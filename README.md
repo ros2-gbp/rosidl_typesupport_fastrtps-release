@@ -1,3 +1,31 @@
+## rosidl_typesupport_fastrtps (lyrical) - 3.9.8-1
+
+The packages in the `rosidl_typesupport_fastrtps` repository were released into the `lyrical` distro by running `/usr/bin/bloom-release -y --rosdistro lyrical rosidl_typesupport_fastrtps --override-release-repository-push-url https://github.com/ros2-gbp/rosidl_typesupport_fastrtps-release.git` on `Thu, 10 Dec 2026 15:10:52 -0000`
+
+These packages were released:
+- `rosidl_typesupport_fastrtps_c`
+- `rosidl_typesupport_fastrtps_cpp`
+
+These packages were explicitly ignored:
+- `fastrtps_cmake_module`
+
+Version of package(s) in repository `rosidl_typesupport_fastrtps`:
+
+- upstream repository: https://github.com/ros2/rosidl_typesupport_fastrtps.git
+- release repository: https://github.com/ros2-gbp/rosidl_typesupport_fastrtps-release.git
+- rosdistro version: `3.9.7-1`
+- old version: `3.9.7-1`
+- new version: `3.9.8-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## rosidl_typesupport_fastrtps (rolling) - 3.10.3-1
 
 The packages in the `rosidl_typesupport_fastrtps` repository were released into the `rolling` distro by running `/usr/bin/bloom-release --non-interactive --no-web --ros-distro rolling rosidl_typesupport_fastrtps --override-release-repository-push-url https://github.com/ros2-gbp/rosidl_typesupport_fastrtps-release.git` on `Thu, 10 Dec 2026 02:48:46 -0000`
