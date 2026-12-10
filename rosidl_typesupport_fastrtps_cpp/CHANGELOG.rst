@@ -2,40 +2,26 @@
 Changelog for package rosidl_typesupport_fastrtps_cpp
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-3.10.3 (2026-12-09)
--------------------
-* Fix arrays and sequences of wchar (`#178 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/178>`_)
-  The C generator crashed calling namespaced_name() on a BasicType. The C++
+3.9.8 (2026-12-10)
+------------------
+* Fix arrays and sequences of wchar (backport `#178 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/178>`_) (`#179 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/179>`_)
+  The C generator crashed or did not compile for these fields, and the C++
   generator passed fixed arrays and unbounded sequences of char16_t to Fast
-  CDR, which has no serialization for them, so the library did not link.
-  Serialize each element as wchar_t, as scalars and bounded sequences do.
-* Fail deserialization when a nested message fails (`#172 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/172>`_)
-  The generated deserializers ignored the result of nested messages, so a nested
-  buffer that could not be resolved gave a corrupted message instead of an error.
-  Co-authored-by: Claude Opus 5.5 <noreply@anthropic.com>
-* Contributors: Maurice Alexander Purnawan, Michael Carroll
+  CDR, which has no serialization for them. Serialize each element as wchar_t.
+  Ported by hand from 5867f5363318de437ad21f171efcb1e5d51ae00e: the templates
+  differ on lyrical.
+* Contributors: Michael Carroll
 
-3.10.2 (2026-11-03)
--------------------
-* Remove custom ament_cppcheck usage. (`#173 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/173>`_)
-* Use rosidl_find_package_idl() to find .idl file paths (`#169 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/169>`_)
-* Remove ament_export_include_directories and ament_export_libraries calls (`#170 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/170>`_)
-* Use the SPDX identifier Apache-2.0 in package.xml license tags (`#167 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/167>`_)
-* print rcl::buffer debug message only once cz it is a hot path. (`#164 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/164>`_)
-* Skip redundant find_package(Python3) in generator extensions (`#163 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/163>`_)
-* Rename generated rosidl_typesupport_fastrtps_c headers to *.hpp (`#160 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/160>`_)
-* feat: Inline serialization from different msgs (`#150 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/150>`_)
-* use C++ 20 in default. (`#156 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/156>`_)
-* Contributors: Chris Lalancette, Janosch Machowinski, Mathias Lüdtke, Michael Carroll, Nathan Wiebe Neufeldt, Tomoya Fujita
+3.9.7 (2026-09-15)
+------------------
+* print rcl::buffer debug message only once cz it is a hot path. (`#164 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/164>`_) (`#165 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/165>`_)
+* Contributors: mergify[bot]
 
-3.10.1 (2026-05-13)
--------------------
-* Clean up logs in buffer serialization functions (`#153 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/153>`_)
-* Update rosidl typesupport to support rosidl::Buffer in nested uint8[] (`#151 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/151>`_)
-* Contributors: CY Chen
-
-3.10.0 (2026-05-05)
--------------------
+3.9.6 (2026-05-13)
+------------------
+* Clean up logs in buffer serialization functions (`#153 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/153>`_) (`#154 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/154>`_)
+* Update rosidl typesupport to support rosidl::Buffer in nested uint8[] (`#151 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/151>`_) (`#152 <https://github.com/ros2/rosidl_typesupport_fastrtps/issues/152>`_)
+* Contributors: mergify[bot]
 
 3.9.5 (2026-04-16)
 ------------------
